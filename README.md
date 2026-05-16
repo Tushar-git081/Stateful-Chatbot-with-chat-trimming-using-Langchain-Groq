@@ -29,8 +29,8 @@ A conversational chatbot built with LangChain and Groq (LLaMA 3.1) that maintain
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo-url>
-cd <your-repo-folder>
+git clone <https://github.com/Tushar-git081/Stateful-Chatbot-with-chat-trimming-using-Langchain-Groq>
+cd <Stateful-Chatbot-with-chat-trimming-using-Langchain-Groq>
 ```
 
 ### 2. Install dependencies
