@@ -7,7 +7,7 @@ import streamlit as st
 load_dotenv()
 
 # Setting the Groq model for output generation
-llm = ChatGroq(model='llama-3.1-8b-instant')
+llm = ChatGroq(model='openai/gpt-oss-20b')
 
 # Streamlit Title
 st.title("Stateful Chatbot With Chat Trimming")
